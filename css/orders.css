@@ -1,0 +1,342 @@
+
+body {
+  max-width: 540px;
+  min-width: 320px;
+  margin: 0 auto;
+  font: normal 14px/1.5 Tahoma, "Lucida Grande", Verdana, "Microsoft Yahei",
+    STXihei, hei;
+  color: #000;
+  background: #f2f2f2;
+  overflow-x: hidden;
+  -webkit-tap-highlight-color: transparent;
+  padding-bottom: 60px;
+}
+
+a {
+  text-decoration: none;
+  color: #222;
+}
+
+
+.orders-header {
+  position: fixed;
+  top: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 100%;
+  min-width: 320px;
+  max-width: 540px;
+  height: 44px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #f6f6f6;
+  border-bottom: 1px solid #ccc;
+  z-index: 10;
+}
+
+.back-btn {
+  position: absolute;
+  left: 10px;
+  width: 15px;
+  height: 15px;
+   border-left: #000 1px solid;
+  border-bottom: #000 1px solid;
+  transform: rotate(45deg);
+}
+
+.orders-header h1 {
+  font-size: 18px;
+  font-weight: normal;
+  color: #333;
+  margin: 0;
+}
+
+.search-order {
+  position: absolute;
+  right: 10px;
+  width: 20px;
+  height: 20px;
+  background: url(../images/search-icon.png) no-repeat center;
+  background-size: contain;
+}
+
+/* 订单筛选 */
+.order-filter {
+  position: fixed;
+  top: 44px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 100%;
+  max-width: 540px;
+  background-color: #fff;
+  z-index: 9;
+  border-bottom: 1px solid #eee;
+}
+
+.filter-tabs {
+  display: flex;
+  overflow-x: auto;
+  white-space: nowrap;
+  padding: 0 10px;
+}
+
+.tab-item {
+  padding: 10px 15px;
+  font-size: 14px;
+  color: #666;
+  position: relative;
+}
+
+.tab-item.active {
+  color: #2eaae0;
+  font-weight: bold;
+}
+
+.tab-item.active::after {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  left: 15px;
+  right: 15px;
+  height: 2px;
+  background-color: #2eaae0;
+}
+
+/* 订单容器 */
+.orders-container {
+  padding-top: 90px;
+  padding-bottom: 20px;
+  background-color: #f2f2f2;
+}
+
+/* 时间筛选 */
+.time-filter {
+  display: flex;
+  background-color: #fff;
+  padding: 10px;
+  margin-bottom: 10px;
+  overflow-x: auto;
+  white-space: nowrap;
+}
+
+.time-item {
+  padding: 5px 15px;
+  font-size: 12px;
+  color: #666;
+  border-radius: 15px;
+  margin-right: 10px;
+  background-color: #f5f5f5;
+}
+
+.time-item.active {
+  background-color: #2eaae0;
+  color: #fff;
+}
+
+/* 订单列表 */
+.order-list {
+  padding: 0 10px;
+}
+
+.order-group {
+  margin-bottom: 15px;
+}
+
+.group-header {
+  font-size: 14px;
+  color: #999;
+  padding: 5px 0;
+  margin-bottom: 5px;
+}
+
+.order-item {
+  background-color: #fff;
+  border-radius: 8px;
+  margin-bottom: 10px;
+  overflow: hidden;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+}
+
+.order-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 15px;
+  border-bottom: 1px solid #eee;
+  font-size: 12px;
+  color: #666;
+}
+
+.order-status {
+  font-size: 12px;
+  padding: 2px 5px;
+  border-radius: 3px;
+}
+
+.order-status.completed {
+  color: #34c2a9;
+  background-color: #e6f7f3;
+}
+
+.order-status.refunded {
+  color: #999;
+  background-color: #f5f5f5;
+}
+
+.order-status.unpaid {
+  color: #ff506c;
+  background-color: #ffebee;
+}
+
+.order-status.unused {
+  color: #ff9000;
+  background-color: #fff3e0;
+}
+
+.order-status.uncomment {
+  color: #2eaae0;
+  background-color: #e6f4fc;
+}
+
+.order-content {
+  display: flex;
+  padding: 15px;
+}
+
+.product-image {
+  width: 80px;
+  height: 80px;
+  border-radius: 5px;
+  overflow: hidden;
+  margin-right: 10px;
+}
+
+.product-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.product-info {
+  flex: 1;
+}
+
+.product-name {
+  font-size: 16px;
+  margin: 0 0 5px;
+  color: #333;
+}
+
+.product-desc, .order-time, .countdown {
+  font-size: 12px;
+  color: #666;
+  margin: 0 0 5px;
+}
+
+.countdown {
+  color: #ff506c;
+}
+
+.order-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 15px;
+  border-top: 1px solid #eee;
+}
+
+.order-price {
+  font-size: 14px;
+  color: #333;
+}
+
+.order-price .price {
+  font-weight: bold;
+  color: #ff506c;
+}
+
+.order-actions {
+  display: flex;
+  gap: 10px;
+}
+
+.btn {
+  padding: 5px 12px;
+  border-radius: 15px;
+  font-size: 12px;
+  border: none;
+}
+
+.btn.secondary {
+  background-color: #f5f5f5;
+  color: #666;
+}
+
+.btn.primary {
+  background-color: #2eaae0;
+  color: #fff;
+}
+
+/* 底部导航 */
+.bottom-nav {
+  position: fixed;
+  bottom: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 100%;
+  max-width: 540px;
+  height: 50px;
+  background-color: #fff;
+  display: flex;
+  border-top: 1px solid #eee;
+  z-index: 100;
+}
+
+.nav-item {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  font-size: 10px;
+  color: #666;
+}
+
+.nav-item.active {
+  color: #2eaae0;
+}
+
+.nav-icon {
+  width: 24px;
+  height: 24px;
+  margin-bottom: 2px;
+  background-size: contain;
+  background-repeat: no-repeat;
+}
+
+.nav-icon.home {
+  background-image: url(../images/nav-home.png);
+}
+.nav-icon.attractions {
+  background-image: url(../images/nav-attractions.png);
+}
+.nav-icon.orders {
+  background-image: url(../images/nav-orders.png);
+}
+.nav-icon.account {
+  background-image: url(../images/nav-account.png);
+}
+
+.nav-item.active .nav-icon.home {
+  background-image: url(../images/nav-home-active.png);
+}
+.nav-item.active .nav-icon.attractions {
+  background-image: url(../images/nav-attractions-active.png);
+}
+.nav-item.active .nav-icon.orders {
+  background-image: url(../images/nav-orders-active.png);
+}
+.nav-item.active .nav-icon.account {
+  background-image: url(../images/nav-account-active.png);
+}

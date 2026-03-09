@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta http-equiv="X-UA-Compatible" content="ie=edge" />
+    <link rel="stylesheet" href="css/normalize.css" />
+    <link rel="stylesheet" href="css/myaccount.css" />
+    <title>我的 - 携程在手，说走就走</title>
+  </head>
+  <body>
+    <div class="account-header">
+      <a href="index.html" class="back-btn"></a>
+      <h1>我的携程</h1>
+    </div>
+
+    <div class="account-container">
+      <!-- 用户信息区域 -->
+      <div class="user-info">
+        <div class="avatar">
+          <img src="upload/avatar.png" alt="用户头像" />
+        </div>
+        <div class="user-detail">
+          <h2 class="username">旅行达人</h2>
+          <p class="member-level">钻石会员</p>
+          <p class="member-points">积分: 12,580</p>
+        </div>
+
+        <div class="settings">
+          <a href="settings.html">
+            <span class="settings-icon"></span>
+          </a>
+        </div>
+        <div class="logout-btn">
+          <span class="logout-icon"></span>
+        </div>
+      </div>
+
+      <div class="logout-modal" id="logoutModal">
+        <div class="modal-content">
+          <p>确定要退出登录吗？</p>
+          <div class="modal-buttons">
+            <button class="btn cancel-btn">取消</button>
+            <button class="btn confirm-btn">确定</button>
+          </div>
+        </div>
+      </div>
+      <!-- 订单状态 -->
+      <div class="order-status">
+        <div class="order-header">
+          <h3>我的订单</h3>
+          <a href="orders.html" class="view-all">查看全部订单</a>
+        </div>
+        <ul class="order-types">
+          <li>
+            <a href="orders.html?type=unpaid">
+              <span class="order-icon unpaid"></span>
+              <span>待支付</span>
+            </a>
+          </li>
+          <li>
+            <a href="orders.html?type=unused">
+              <span class="order-icon unused"></span>
+              <span>待使用</span>
+            </a>
+          </li>
+          <li>
+            <a href="orders.html?type=uncomment">
+              <span class="order-icon uncomment"></span>
+              <span>待评价</span>
+            </a>
+          </li>
+          <li>
+            <a href="orders.html?type=refund">
+              <span class="order-icon refund"></span>
+              <span>退款/售后</span>
+            </a>
+          </li>
+        </ul>
+      </div>
+
+      <!-- 常用工具 -->
+      <div class="tools-section">
+        <h3>常用工具</h3>
+        <ul class="tools-list">
+          <li>
+            <a href="coupons.html">
+              <span class="tool-icon coupons"></span>
+              <span>优惠券</span>
+              <span class="badge">5张</span>
+            </a>
+          </li>
+          <li>
+            <a href="giftcards.html">
+              <span class="tool-icon giftcards"></span>
+              <span>礼品卡</span>
+            </a>
+          </li>
+          <li>
+            <a href="wishlist.html">
+              <span class="tool-icon wishlist"></span>
+              <span>心愿单</span>
+            </a>
+          </li>
+          <li>
+            <a href="history.html">
+              <span class="tool-icon history"></span>
+              <span>浏览历史</span>
+            </a>
+          </li>
+          <li>
+            <a href="wallet.html">
+              <span class="tool-icon wallet"></span>
+              <span>钱包</span>
+              <span class="balance">¥1,258.00</span>
+            </a>
+          </li>
+          <li>
+            <a href="address.html">
+              <span class="tool-icon address"></span>
+              <span>常用信息</span>
+            </a>
+          </li>
+          <li>
+            <a href="customer-service.html">
+              <span class="tool-icon service"></span>
+              <span>客服中心</span>
+            </a>
+          </li>
+          <li>
+            <a href="settings.html">
+              <span class="tool-icon settings"></span>
+              <span>设置</span>
+            </a>
+          </li>
+        </ul>
+      </div>
+
+      <!-- 旅行足迹 -->
+      <div class="travel-footprint">
+        <h3>我的旅行足迹 <span class="view-more">查看更多</span></h3>
+        <div class="footprint-map">
+          <img src="upload/travel-map.jpg" alt="旅行足迹地图" />
+        </div>
+        <div class="footprint-stats">
+          <div class="stat-item">
+            <strong>12</strong>
+            <span>去过城市</span>
+          </div>
+          <div class="stat-item">
+            <strong>28</strong>
+            <span>入住酒店</span>
+          </div>
+          <div class="stat-item">
+            <strong>5,680</strong>
+            <span>飞行里程</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- 推荐内容 -->
+      <div class="recommendations">
+        <h3>为你推荐</h3>
+        <div class="recommend-list">
+          <div class="recommend-item">
+            <img src="upload/recommend1.jpg" alt="推荐目的地" />
+            <p>根据你的喜好推荐: 丽江古城</p>
+          </div>
+          <div class="recommend-item">
+            <img src="upload/recommend2.jpg" alt="特价机票" />
+            <p>特价机票: 北京→上海 ¥298起</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <script src="js/myaccount.js"></script>
+    <audio
+      id="logoutSound"
+      src="sounds/logout-sound.mp3"
+      preload="auto"
+    ></audio>
+    <audio
+      id="logoutConfirmSound"
+      src="sounds/confirm-sound.mp3"
+      preload="auto"
+    ></audio>
+  </body>
+</html>

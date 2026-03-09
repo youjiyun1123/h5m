@@ -1,0 +1,231 @@
+/* 继承主样式的基本设置 */
+body {
+  max-width: 540px;
+  min-width: 320px;
+  margin: 0 auto;
+  font: normal 14px/1.5 Tahoma, "Lucida Grande", Verdana, "Microsoft Yahei",
+    STXihei, hei;
+  color: #000;
+  background: #f2f2f2;
+  overflow-x: hidden;
+  -webkit-tap-highlight-color: transparent;
+}
+
+a {
+  text-decoration: none;
+  color: #222;
+}
+
+/* 登录头部 */
+.login-header {
+  position: fixed;
+  top: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 100%;
+  min-width: 320px;
+  max-width: 540px;
+  height: 44px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #f6f6f6;
+  border-bottom: 1px solid #ccc;
+  z-index: 10;
+}
+
+.back-btn {
+  position: absolute;
+  left: 10px;
+  width: 15px;
+  height: 15px;
+  border-left: #000 1px solid;
+  border-bottom: #000 1px solid;
+   transform: rotate(45deg);
+ 
+}
+
+.login-header h1 {
+  font-size: 18px;
+  font-weight: normal;
+  color: #333;
+  margin: 0;
+}
+
+/* 登录容器 */
+.login-container {
+  padding-top: 60px;
+  padding-bottom: 20px;
+  background-color: #fff;
+  min-height: 100vh;
+}
+
+.login-logo {
+  text-align: center;
+  padding: 30px 0 20px;
+}
+
+.login-logo img {
+  width: 60px;
+  height: auto;
+}
+
+/* 登录表单 */
+.login-form {
+  padding: 0 20px;
+}
+
+.form-group {
+  margin-bottom: 15px;
+}
+
+.form-input {
+  width: 100%;
+  height: 44px;
+  padding: 10px 15px;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  font-size: 14px;
+  box-sizing: border-box;
+}
+
+.form-input:focus {
+  border-color: #2eaae0;
+  outline: none;
+}
+
+/* 表单选项 */
+.form-options {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+  font-size: 12px;
+}
+
+.remember-me {
+  display: flex;
+  align-items: center;
+  color: #666;
+}
+
+.remember-me input {
+  margin-right: 5px;
+}
+
+.forgot-pwd {
+  color: #2eaae0;
+}
+
+/* 登录按钮 */
+.login-btn {
+  width: 100%;
+  height: 44px;
+  background: -webkit-linear-gradient(left, #ff9000, #ff5000);
+  border: none;
+  border-radius: 4px;
+  color: #fff;
+  font-size: 16px;
+  margin-bottom: 20px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+/* 快速登录 */
+.quick-login {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.quick-login p {
+  position: relative;
+  color: #999;
+  font-size: 12px;
+  margin: 20px 0;
+}
+
+.quick-login p::before,
+.quick-login p::after {
+  content: "";
+  position: absolute;
+  top: 50%;
+  width: 30%;
+  height: 1px;
+  background-color: #eee;
+}
+
+.quick-login p::before {
+  left: 0;
+}
+
+.quick-login p::after {
+  right: 0;
+}
+
+.login-icons {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+}
+
+.login-icons a {
+  display: block;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background-size: contain;
+}
+
+.icon-wechat {
+  background: url(../upload/wechat-icon.png) no-repeat center;
+}
+
+.icon-qq {
+  background: url(../upload/qq-icon.png) no-repeat center;
+}
+
+.icon-weibo {
+  background: url(../upload/weibo-icon.png) no-repeat center;
+}
+
+
+.register-link {
+  text-align: center;
+  color: #666;
+  font-size: 14px;
+}
+
+.register-link a {
+  color: #2eaae0;
+  font-weight: bold;
+}
+
+.error-message {
+  color: #ff506c;
+  font-size: 12px;
+  margin-top: 5px;
+  height: 16px;
+}
+
+
+.form-group {
+  margin-bottom: 15px;
+  position: relative;
+}
+
+.logout-notification {
+  display: none;
+  background-color: #34c2a9;
+  color: white;
+  text-align: center;
+  padding: 10px;
+  margin: 0 15px 15px;
+  border-radius: 4px;
+  animation: fadeInOut 2.5s ease;
+}
+
+@keyframes fadeInOut {
+  0% { opacity: 0; transform: translateY(-10px); }
+  15% { opacity: 1; transform: translateY(0); }
+  85% { opacity: 1; transform: translateY(0); }
+  100% { opacity: 0; transform: translateY(-10px); }
+}

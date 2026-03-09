@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta http-equiv="X-UA-Compatible" content="ie=edge" />
+    <link rel="stylesheet" href="css/normalize.css" />
+    <link rel="stylesheet" href="css/attractions.css" />
+    <title>景点·玩乐 - 携程在手，说走就走</title>
+  </head>
+  <body>
+    <div class="attractions-header">
+      <a href="index.html" class="back-btn"></a>
+      <div class="search-box">
+        <input type="text" placeholder="搜索景点、玩乐项目">
+        <span class="search-icon"></span>
+      </div>
+    </div>
+    
+    <div class="attractions-container">
+      <!-- 分类导航 -->
+      <div class="category-nav">
+        <div class="category-list">
+          <div class="category-item active">
+            <span class="category-icon all"></span>
+            <span>全部</span>
+          </div>
+          <div class="category-item">
+            <span class="category-icon tickets"></span>
+            <span>门票</span>
+          </div>
+          <div class="category-item">
+            <span class="category-icon tours"></span>
+            <span>一日游</span>
+          </div>
+          <div class="category-item">
+            <span class="category-icon shows"></span>
+            <span>演出</span>
+          </div>
+          <div class="category-item">
+            <span class="category-icon experiences"></span>
+            <span>体验</span>
+          </div>
+          <div class="category-item">
+            <span class="category-icon more"></span>
+            <span>更多</span>
+          </div>
+        </div>
+      </div>
+      
+      
+      <div class="filter-bar">
+        <div class="filter-item">
+          <span>推荐排序</span>
+          <span class="arrow-down"></span>
+        </div>
+        <div class="filter-item">
+          <span>全部景点</span>
+          <span class="arrow-down"></span>
+        </div>
+        <div class="filter-item">
+          <span>筛选</span>
+          <span class="filter-icon"></span>
+        </div>
+      </div>
+      
+      <!-- 热门推荐 -->
+      <div class="hot-recommend">
+        <h3>热门推荐</h3>
+        <div class="recommend-slider">
+          <div class="recommend-item" style="background-image: url('upload/hot1.jpg')">
+            <div class="recommend-content">
+              <span class="tag">网红打卡</span>
+              <h4>上海迪士尼乐园</h4>
+              <p class="price">¥399<span>起</span></p>
+              <p class="desc">超10万人预订 | 可订明日</p>
+            </div>
+          </div>
+          <div class="recommend-item" style="background-image: url('upload/hot2.jpg')">
+            <div class="recommend-content">
+              <span class="tag">限时特惠</span>
+              <h4>北京故宫博物院</h4>
+              <p class="price">¥60<span>起</span></p>
+              <p class="desc">历史文化 | 必去景点</p>
+            </div>
+          </div>
+          <div class="recommend-item" style="background-image: url('upload/hot3.jpg')">
+            <div class="recommend-content">
+              <span class="tag">亲子优选</span>
+              <h4>广州长隆野生动物世界</h4>
+              <p class="price">¥350<span>起</span></p>
+              <p class="desc">亲近自然 | 动物互动</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      
+      <!-- 景点列表 -->
+      <div class="attractions-list">
+        <div class="list-header">
+          <h3>全部景点</h3>
+          <span class="total">共1258个景点</span>
+        </div>
+        
+        <div class="attraction-item">
+          <div class="attraction-image">
+            <img src="upload/attraction1.jpg" alt="上海外滩">
+            <span class="discount">8折</span>
+          </div>
+          <div class="attraction-info">
+            <h4>上海外滩</h4>
+            <div class="rating">
+              <span class="stars">★★★★★</span>
+              <span class="score">4.8分</span>
+              <span class="reviews">1.2万条评论</span>
+            </div>
+            <p class="location">上海市黄浦区中山东一路</p>
+            <p class="intro">上海最具标志性的景点，欣赏黄浦江两岸风光...</p>
+            <div class="price-info">
+              <span class="current-price">¥120</span>
+              <span class="original-price">¥150</span>
+              <span class="distance">距您3.5km</span>
+            </div>
+          </div>
+        </div>
+        
+        <div class="attraction-item">
+          <div class="attraction-image">
+            <img src="upload/attraction2.jpg" alt="西湖">
+            <span class="tag-free">免票</span>
+          </div>
+          <div class="attraction-info">
+            <h4>杭州西湖</h4>
+            <div class="rating">
+              <span class="stars">★★★★☆</span>
+              <span class="score">4.7分</span>
+              <span class="reviews">2.5万条评论</span>
+            </div>
+            <p class="location">浙江省杭州市西湖区</p>
+            <p class="intro">中国十大风景名胜之一，世界文化遗产...</p>
+            <div class="price-info">
+              <span class="current-price">免费</span>
+              <span class="distance">距您15km</span>
+            </div>
+          </div>
+        </div>
+        
+        <div class="attraction-item">
+          <div class="attraction-image">
+            <img src="upload/attraction3.jpg" alt="张家界国家森林公园">
+            <span class="tag-hot">热门</span>
+          </div>
+          <div class="attraction-info">
+            <h4>张家界国家森林公园</h4>
+            <div class="rating">
+              <span class="stars">★★★★★</span>
+              <span class="score">4.9分</span>
+              <span class="reviews">8千条评论</span>
+            </div>
+            <p class="location">湖南省张家界市武陵源区</p>
+            <p class="intro">《阿凡达》取景地，世界自然遗产...</p>
+            <div class="price-info">
+              <span class="current-price">¥228</span>
+              <span class="original-price">¥285</span>
+              <span class="distance">距您120km</span>
+            </div>
+          </div>
+        </div>
+      </div>
+      
+      <!-- 特色玩法 -->
+      <div class="special-experiences">
+        <h3>特色玩法</h3>
+        <div class="experience-grid">
+          <div class="experience-item">
+            <img src="upload/exp1.jpg" alt="夜游黄浦江">
+            <h4>夜游黄浦江</h4>
+            <p class="price">¥168起</p>
+          </div>
+          <div class="experience-item">
+            <img src="upload/exp2.jpg" alt="长城徒步">
+            <h4>长城徒步</h4>
+            <p class="price">¥280起</p>
+          </div>
+          <div class="experience-item">
+            <img src="upload/exp3.jpg" alt="成都熊猫基地">
+            <h4>成都熊猫基地</h4>
+            <p class="price">¥58起</p>
+          </div>
+          <div class="experience-item">
+            <img src="upload/exp4.jpg" alt="西安兵马俑">
+            <h4>西安兵马俑</h4>
+            <p class="price">¥120起</p>
+          </div>
+        </div>
+      </div>
+      
+      <!-- 当地向导 -->
+      <div class="local-guides">
+        <h3>当地向导 <span class="view-more">查看全部</span></h3>
+        <div class="guide-list">
+          <div class="guide-item">
+            <img src="upload/guide1.png" alt="北京向导" class="guide-avatar">
+            <div class="guide-info">
+              <h4>北京老李</h4>
+              <div class="rating">
+                <span class="stars">★★★★★</span>
+                <span class="score">4.9分</span>
+              </div>
+              <p class="specialty">专长：历史文化讲解</p>
+              <p class="service-count">服务过1280人</p>
+            </div>
+            <button class="contact-btn">咨询</button>
+          </div>
+          <div class="guide-item">
+            <img src="upload/guide2.jpg" alt="上海向导" class="guide-avatar">
+            <div class="guide-info">
+              <h4>上海小王</h4>
+              <div class="rating">
+                <span class="stars">★★★★☆</span>
+                <span class="score">4.7分</span>
+              </div>
+              <p class="specialty">专长：美食探店</p>
+              <p class="service-count">服务过890人</p>
+            </div>
+            <button class="contact-btn">咨询</button>
+          </div>
+        </div>
+      </div>
+    </div>
+    
+    
+    
+    <script src="js/attractions.js"></script>
+  </body>
+</html>

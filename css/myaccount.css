@@ -1,0 +1,490 @@
+/* 继承主样式的基本设置 */
+body {
+  max-width: 540px;
+  min-width: 320px;
+  margin: 0 auto;
+  font: normal 14px/1.5 Tahoma, "Lucida Grande", Verdana, "Microsoft Yahei",
+    STXihei, hei;
+  color: #000;
+  background: #f2f2f2;
+  overflow-x: hidden;
+  -webkit-tap-highlight-color: transparent;
+}
+ul {
+  list-style: none;
+}
+a {
+  text-decoration: none;
+  color: #222;
+}
+
+/* 账户头部 */
+.account-header {
+  position: fixed;
+  top: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 100%;
+  min-width: 320px;
+  max-width: 540px;
+  height: 44px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #f6f6f6;
+  border-bottom: 1px solid #ccc;
+  z-index: 10;
+}
+
+.back-btn {
+  position: absolute;
+  left: 10px;
+  width: 15px;
+  height: 15px;
+  border-left: #000 1px solid;
+  border-bottom: #000 1px solid;
+  transform: rotate(45deg);
+}
+
+.account-header h1 {
+  font-size: 18px;
+  font-weight: normal;
+  color: #333;
+  margin: 0;
+}
+
+/* 账户容器 */
+.account-container {
+  padding-top: 60px;
+  padding-bottom: 20px;
+  background-color: #fff;
+  min-height: 100vh;
+}
+
+/* 用户信息区域 */
+.user-info {
+  display: flex;
+  align-items: center;
+  padding: 15px;
+  background: linear-gradient(to right, #ff9000, #ff5000);
+  color: #fff;
+  position: relative;
+}
+
+.avatar {
+  width: 70px;
+  height: 70px;
+  border-radius: 50%;
+  overflow: hidden;
+  border: 2px solid rgba(255, 255, 255, 0.5);
+}
+
+.avatar img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.user-detail {
+  flex: 1;
+  padding-left: 15px;
+}
+
+.username {
+  font-size: 18px;
+  margin: 0 0 5px;
+}
+
+.member-level {
+  font-size: 12px;
+  background-color: rgba(0, 0, 0, 0.2);
+  padding: 2px 8px;
+  border-radius: 10px;
+  display: inline-block;
+  margin: 0 0 5px;
+}
+
+.member-points {
+  font-size: 12px;
+  margin: 0;
+}
+
+.settings {
+  margin-top: auto;
+}
+
+.settings-icon {
+  display: block;
+  width: 20px;
+  height: 20px;
+  background: url(../images/settings-icon.png) no-repeat center;
+  background-size: contain;
+}
+
+/* 订单状态 */
+.order-status {
+  background-color: #fff;
+  margin: 10px;
+  border-radius: 8px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+}
+
+.order-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 15px;
+  border-bottom: 1px solid #eee;
+}
+
+.order-header h3 {
+  font-size: 16px;
+  margin: 0;
+}
+
+.view-all {
+  font-size: 12px;
+  color: #999;
+}
+
+.order-types {
+  display: flex;
+  padding: 10px 0;
+}
+
+.order-types li {
+  flex: 1;
+  text-align: center;
+}
+
+.order-types a {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  color: #666;
+}
+
+.order-icon {
+  width: 30px;
+  height: 30px;
+  margin-bottom: 5px;
+  background-size: contain;
+  background-repeat: no-repeat;
+}
+
+.order-icon.unpaid {
+  background-image: url(../images/order-unpaid.png);
+}
+.order-icon.unused {
+  background-image: url(../images/order-unused.png);
+}
+.order-icon.uncomment {
+  background-image: url(../images/order-uncomment.png);
+}
+.order-icon.refund {
+  background-image: url(../images/order-refund.png);
+}
+
+/* 常用工具 */
+.tools-section {
+  background-color: #fff;
+  margin: 10px;
+  border-radius: 8px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+  padding: 15px;
+}
+
+.tools-section h3 {
+  font-size: 16px;
+  margin: 0 0 15px;
+  padding-bottom: 10px;
+  border-bottom: 1px solid #eee;
+}
+
+.tools-list {
+  display: flex;
+  flex-wrap: wrap;
+}
+
+.tools-list li {
+  width: 25%;
+  margin-bottom: 15px;
+  text-align: center;
+}
+
+.tools-list a {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  color: #666;
+  font-size: 12px;
+  position: relative;
+}
+
+.tool-icon {
+  width: 25px;
+  height: 25px;
+  margin-bottom: 5px;
+  background-size: contain;
+  background-repeat: no-repeat;
+}
+
+.tool-icon.coupons {
+  background-image: url(../images/tool-coupons.png);
+}
+.tool-icon.giftcards {
+  background-image: url(../images/tool-giftcards.png);
+}
+.tool-icon.wishlist {
+  background-image: url(../images/tool-wishlist.png);
+}
+.tool-icon.history {
+  background-image: url(../images/tool-history.png);
+}
+.tool-icon.wallet {
+  background-image: url(../images/tool-wallet.png);
+}
+.tool-icon.address {
+  background-image: url(../images/tool-address.png);
+}
+.tool-icon.service {
+  background-image: url(../images/tool-service.png);
+}
+.tool-icon.settings {
+  background-image: url(../images/tool-settings.png);
+}
+
+.badge {
+  position: absolute;
+  top: -5px;
+  right: 5px;
+  background-color: #ff506c;
+  color: #fff;
+  font-size: 10px;
+  padding: 1px 4px;
+  border-radius: 10px;
+}
+
+.balance {
+  color: #ff9000;
+  font-weight: bold;
+}
+
+/* 旅行足迹 */
+.travel-footprint {
+  background-color: #fff;
+  margin: 10px;
+  border-radius: 8px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+  padding: 15px;
+}
+
+.travel-footprint h3 {
+  font-size: 16px;
+  margin: 0 0 15px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.view-more {
+  font-size: 12px;
+  color: #999;
+  font-weight: normal;
+}
+
+.footprint-map {
+  margin-bottom: 15px;
+}
+
+.footprint-map img {
+  width: 100%;
+  border-radius: 5px;
+}
+
+.footprint-stats {
+  display: flex;
+  justify-content: space-around;
+  text-align: center;
+}
+
+.stat-item {
+  flex: 1;
+}
+
+.stat-item strong {
+  font-size: 18px;
+  color: #ff9000;
+  display: block;
+  margin-bottom: 5px;
+}
+
+.stat-item span {
+  font-size: 12px;
+  color: #999;
+}
+
+/* 推荐内容 */
+.recommendations {
+  background-color: #fff;
+  margin: 10px;
+  border-radius: 8px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+  padding: 15px;
+}
+
+.recommendations h3 {
+  font-size: 16px;
+  margin: 0 0 15px;
+}
+
+.recommend-list {
+  display: flex;
+  overflow-x: auto;
+  gap: 10px;
+}
+
+.recommend-item {
+  min-width: 200px;
+}
+
+.recommend-item img {
+  width: 100%;
+  border-radius: 5px;
+  margin-bottom: 5px;
+}
+
+.recommend-item p {
+  font-size: 12px;
+  margin: 0;
+  color: #666;
+}
+/* 添加退出按钮样式 */
+.logout-btn {
+  position: absolute;
+  right: 20px;
+  top: 15px;
+  width: 24px;
+  height: 24px;
+  cursor: pointer;
+}
+
+.logout-icon {
+  display: block;
+  width: 100%;
+  height: 100%;
+  background: url(../images/logout-icon.png) no-repeat center;
+  background-size: contain;
+  opacity: 0.8;
+}
+
+.logout-btn:hover .logout-icon {
+  opacity: 1;
+}
+
+/* 退出确认弹窗样式 */
+.logout-modal {
+  display: none;
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: rgba(0, 0, 0, 0.5);
+  z-index: 1000;
+  justify-content: center;
+  align-items: center;
+}
+
+.logout-modal.show {
+  display: flex;
+}
+
+.modal-content {
+  background-color: #fff;
+  padding: 20px;
+  border-radius: 8px;
+  width: 80%;
+  max-width: 300px;
+  text-align: center;
+}
+
+.modal-content p {
+  margin-bottom: 20px;
+  font-size: 16px;
+}
+
+.modal-buttons {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+}
+
+.modal-buttons .btn {
+  padding: 8px 20px;
+  border-radius: 4px;
+  font-size: 14px;
+  border: none;
+  cursor: pointer;
+}
+
+.cancel-btn {
+  background-color: #f5f5f5;
+  color: #666;
+}
+
+.confirm-btn {
+  background-color: #ff506c;
+  color: #fff;
+}
+/* 更新退出确认弹窗样式，添加动画 */
+.logout-modal {
+  display: none;
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: rgba(0, 0, 0, 0.5);
+  z-index: 1000;
+  justify-content: center;
+  align-items: center;
+  opacity: 0;
+  transition: opacity 0.3s ease;
+}
+
+.logout-modal.show {
+  display: flex;
+  opacity: 1;
+}
+
+.modal-content {
+  background-color: #fff;
+  padding: 20px;
+  border-radius: 8px;
+  width: 80%;
+  max-width: 300px;
+  text-align: center;
+  transform: translateY(-20px);
+  transition: transform 0.3s ease, opacity 0.3s ease;
+  opacity: 0;
+}
+
+.logout-modal.show .modal-content {
+  transform: translateY(0);
+  opacity: 1;
+}
+
+/* 添加退出动画 */
+@keyframes fadeOut {
+  from {
+    opacity: 1;
+  }
+  to {
+    opacity: 0;
+  }
+}
+
+.logout-animation {
+  animation: fadeOut 0.5s ease forwards;
+}
